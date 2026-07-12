@@ -1,0 +1,116 @@
+.mood-section{
+    padding:80px 20px;
+    text-align:center;
+
+}
+
+.mood-section p{
+    margin-bottom:20px;
+}
+
+.mood-section h2{
+    color:var(--primary);
+    margin-bottom:20px;
+}
+
+.mood-section select{
+    padding:12px;
+    border-radius:10px;
+    width:220px;
+    margin-right:15px;
+}
+
+.mood-section button{
+    padding:12px 22px;
+    border:none;
+    border-radius:10px;
+    background:var(--primary);
+    color:white;
+    cursor:pointer;
+}
+
+.mood-section button:hover{
+    background:var(--primary-hover);
+}
+
+.mood-card{
+    margin:30px auto;
+    width:320px;
+    padding:20px;
+    background:var(--card);
+    border-radius:18px;
+    box-shadow:var(--shadow);
+    transition:.35s;
+}
+.mood-card hr{
+    margin:20px 0;
+    border:none;
+    border-top:1px solid #ddd;
+}
+
+.mood-card h4{
+    color:var(--primary);
+    margin-bottom:10px;
+}
+
+.mood-card p{
+    line-height:1.6;
+}
+.mood-card{
+    margin:25px auto;
+    max-width:400px;
+    background:var(--card);
+    padding:20px;
+    border-radius:18px;
+    box-shadow:var(--shadow);
+    text-align:left;
+}
+
+.mood-card h4{
+    color:var(--primary);
+    margin-bottom:10px;
+}
+
+.mood-card hr{
+    margin:15px 0;
+    border:none;
+    border-top:1px solid #ddd;
+}
+
+.mood-card p{
+    line-height:1.6;
+}
+
+.delete-btn {
+  margin-top: 15px;
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: #e63956;
+}
+
+.mood-top{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:15px;
+}
+
+.tip-box{
+margin-top:15px;
+background:#ffe6ee;
+padding:14px;
+border-radius:12px;
+line-height:1.5;
+}
+
+.dark-theme .tip-box{
+background:#2d2d2d;
+}

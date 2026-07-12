@@ -1,0 +1,78 @@
+.notes-section{
+padding:80px 10%;
+text-align:center;
+}
+
+.notes-section textarea{
+
+width:100%;
+max-width:700px;
+height:150px;
+
+padding:18px;
+
+border-radius:14px;
+
+border:1px solid #ddd;
+
+resize:none;
+
+font-size:16px;
+
+margin:20px 0;
+
+}
+
+.note-card{
+
+max-width:700px;
+
+margin:25px auto;
+
+background:white;
+
+padding:20px;
+
+border-radius:18px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+text-align:left;
+
+}
+
+.dark-theme .note-card{
+
+background:#242424;
+
+color:white;
+
+}
+
+.note-card small{
+
+display:block;
+
+margin-top:15px;
+
+color:#888;
+
+}
+
+.delete-btn{
+
+margin-top:15px;
+
+background:#ff5d8f;
+
+color:white;
+
+border:none;
+
+padding:10px 18px;
+
+border-radius:10px;
+
+cursor:pointer;
+
+}

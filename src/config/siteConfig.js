@@ -1,1 +1,1 @@
-export const SITE_NAME = "Women's Wellness Platform";
+export const SITE_NAME = "HerHaven";

@@ -1,0 +1,151 @@
+.tracker-section {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.tracker-section h2 {
+  color: var(--primary);
+  margin-bottom: 40px;
+}
+
+.tracker-card {
+  max-width: 450px;
+
+  margin: auto;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+
+  padding: 30px;
+
+ background: var(--card);
+
+  border-radius: 20px;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  transition:.35s;
+}
+
+.tracker-card input {
+  padding: 12px;
+
+  border-radius: 10px;
+
+  border: 1px solid #ddd;
+}
+
+.tracker-card button {
+  background: var(--primary);
+
+  color: white;
+
+  border: none;
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+}
+
+.tracker-card button:hover {
+  background: var(--primary-hover);
+}
+.error-message {
+  margin-top: 15px;
+  color: #d63384;
+  font-weight: 500;
+  background: #ffe6f0;
+  padding: 10px;
+  border-radius: 10px;
+}
+.results-card{
+    margin-top:30px;
+    background:var(--card);
+    padding:25px;
+    border-radius:18px;
+
+    border-left:6px solid var(--primary);
+
+    box-shadow:var(--shadow);
+}
+
+.results-card h3 {
+  color: var(--primary);
+  margin-bottom: 15px;
+}
+
+.results-card p {
+  margin: 10px 0;
+}
+
+.history-card {
+  background: var(--card);
+  color: var(--text);
+  padding: 18px;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+  margin-top: 15px;
+  text-align: left;
+}
+
+.delete-btn {
+  margin-top: 15px;
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: #e63956;
+}
+
+.history-card{
+    background:white;
+    border-radius:18px;
+    padding:22px;
+    margin-top:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.dark-theme .history-card{
+    background:#1f1f1f;
+}
+
+.history-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.history-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+}
+
+.history-label{
+    font-size:.85rem;
+    color:#ff5d8f;
+    font-weight:600;
+}
+
+.history-grid p{
+    margin-top:6px;
+    font-size:1rem;
+    font-weight:500;
+}
+
+.delete-btn{
+    margin-top:20px;
+    width:100%;
+}

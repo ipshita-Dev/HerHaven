@@ -1,0 +1,36 @@
+.react-calendar{
+width:100%;
+max-width:650px;
+margin:auto;
+border:none;
+border-radius:20px;
+padding:20px;
+box-shadow:0 8px 25px rgba(0,0,0,.15);
+}
+
+.dark-theme .react-calendar{
+background:#222;
+color:white;
+}
+
+.period-dot{
+font-size:18px;
+text-align:center;
+}
+
+.calendar-popup{
+margin-top:30px;
+background:white;
+padding:20px;
+border-radius:18px;
+box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.dark-theme .calendar-popup{
+background:#2a2a2a;
+color:white;
+}
+
+.calendar-popup p{
+margin:10px 0;
+}
