@@ -1,16 +1,141 @@
-# React + Vite
+# HerHaven
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-Cloud%20Firestore-FFCA28?logo=firebase&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-Currently, two official plugins are available:
+HerHaven is a women's wellness web application that provides essential health and safety resources through a clean, responsive interface. The platform enables users to monitor their menstrual cycles, track daily moods, maintain personal wellness notes, access emergency helplines, and discover nearby gynecologists, all in one place.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Secure user authentication with Firebase Authentication
+- Period tracker with cycle prediction and history
+- Calendar view for previous cycle records
+- Daily mood tracker with personalized wellness tips
+- Personal wellness notes
+- Emergency SOS and women's helpline resources
+- Gynecologist finder
+- Personalized dashboard
+- Light and Dark mode support
+- Responsive design for desktop and mobile devices
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technology Stack
+
+### Frontend
+
+- React
+- Vite
+- JavaScript (ES6+)
+- CSS3
+
+### Backend Services
+
+- Firebase Authentication
+- Cloud Firestore
+
+### Deployment
+
+- Vercel
+
+## Folder Structure
+
+```text
+src/
+│
+├── components/
+├── config/
+├── context/
+├── styles/
+├── firebase.js
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+## Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/ipshita-Dev/HerHaven
+```
+
+Navigate to the project directory
+
+```bash
+cd HerHaven
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start the development server
+
+```bash
+npm run dev
+```
+
+---
+
+## Screenshots
+
+### Home Page
+
+![Home](public/home.png)
+
+### Dashboard
+
+![Dashboard](public/dashboard.png)
+
+### Period Tracker
+
+![Period Tracker](public/period.png)
+
+### Mood Tracker
+
+![Mood Tracker](public/mood.png)
+
+### Notes
+
+![Notes](public/notes.png)
+
+### Dark Mode
+
+![Dark Mode](public/darkmode.png)
+
+---
+
+## Live Demo
+
+https://herhaven-app.vercel.app/
+
+---
+
+## Future Improvements
+
+- Traditional Node.js and Express backend
+- MongoDB integration
+- JWT Authentication
+- Google Maps API integration for nearby healthcare providers
+- Appointment booking system
+- AI-powered wellness assistant
+- Push notifications and reminders
+
+---
+
+## Author
+
+**Ipshita Nayan**
+
+M.Sc. Biological Sciences
+
+BITS Pilani, Hyderabad Campus

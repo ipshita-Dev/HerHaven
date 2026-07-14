@@ -78,7 +78,10 @@ function Notes({ requireLogin }) {
   }
 
   return (
-    <section className="notes-section">
+    <section
+  id="notes"
+  className="notes-section"
+>
 
       <h2>📝 Personal Notes</h2>
 

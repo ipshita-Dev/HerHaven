@@ -122,12 +122,13 @@ useEffect(() => {
   return (
     <div>
       <Navbar
-        darkMode={darkMode}
-        setDarkMode={setDarkMode}
-        user={user}
-        handleLogin={login}
-        handleLogout={logout}
-      />
+  darkMode={darkMode}
+  setDarkMode={setDarkMode}
+  user={user}
+  handleLogin={login}
+  handleLogout={logout}
+  openDashboard={() => setShowDashboard(true)}
+/>
 
       <Hero />
 

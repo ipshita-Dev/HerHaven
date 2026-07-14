@@ -42,8 +42,8 @@ function Dashboard({
             </h1>
 
             <p className="welcome-text">
-              We're so happy to have you here 💖
-            </p>
+            Track your wellness, build healthy habits, and take care of yourself—one day at a time.
+           </p>
 
             <div className="dashboard-item">
               <p>🩸 Track your menstrual cycle</p>
@@ -81,6 +81,10 @@ function Dashboard({
               {user.displayName.split(" ")[0]}!
             </h1>
 
+            <p className="welcome-text">
+              Here's your wellness summary for today.
+            </p>
+
             <div className="dashboard-item">
               <h3>🩸 Next Period</h3>
 
@@ -105,24 +109,23 @@ function Dashboard({
             </div>
 
             <div className="dashboard-item">
-              <h3>🌱 Your Progress</h3>
 
-              <p>
-                😊 You've checked in with
-                your mood{" "}
-                <strong>{moodCount}</strong>{" "}
-                {moodCount === 1
-                  ? "time"
-                  : "times"}.
-              </p>
+             <h3>📈 Your Activity</h3>
 
-              <p>
-                🩸 You've tracked{" "}
-                <strong>{cycleCount}</strong>{" "}
-                {cycleCount === 1
-                  ? "cycle"
-                  : "cycles"}.
-              </p>
+             <div className="stats">
+
+             <div className="stat-card">
+             <h2>{moodCount}</h2>
+             <p>Mood Entries</p>
+            </div>
+
+            <div className="stat-card">
+            <h2>{cycleCount}</h2>
+            <p>Cycle Records</p>
+            </div>
+
+            </div>
+
             </div>
 
             <div className="dashboard-item">
@@ -143,7 +146,7 @@ function Dashboard({
               className="continue-btn"
               onClick={onClose}
             >
-              Continue →
+              Continue to HerHaven →
             </button>
           </>
         )}

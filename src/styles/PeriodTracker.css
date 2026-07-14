@@ -23,9 +23,9 @@
 
  background: var(--card);
 
-  border-radius: 20px;
+  border-radius: 22px;
 
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+box-shadow:var(--shadow);
 
   transition:.35s;
 }
@@ -67,7 +67,7 @@
     margin-top:30px;
     background:var(--card);
     padding:25px;
-    border-radius:18px;
+    border-radius:20px;
 
     border-left:6px solid var(--primary);
 
@@ -80,17 +80,18 @@
 }
 
 .results-card p {
-  margin: 10px 0;
+  margin: 20px auto;
 }
 
 .history-card {
   background: var(--card);
   color: var(--text);
   padding: 18px;
-  border-radius: 15px;
+  border-radius: 20px;
   box-shadow: var(--shadow);
   margin-top: 15px;
   text-align: left;
+  transition: .3s;
 }
 
 .delete-btn {

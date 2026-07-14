@@ -19,18 +19,26 @@
 }
 
 .doctor-card{
-    margin:30px auto;
-    max-width:400px;
-    background:var(--card);
-    padding:25px;
-    border-radius:18px;
-    box-shadow:var(--shadow);
+
+margin:0;
+
+background:var(--card);
+
+padding:24px;
+
+border-radius:20px;
+
+box-shadow:var(--shadow);
+
+transition:.3s;
+
 }
 
 .doctor-card:hover{
-    transform:translateY(-5px);
-}
 
+transform:translateY(-6px);
+
+}
 .doctor-section button{
     background: var(--primary);
     color: white;

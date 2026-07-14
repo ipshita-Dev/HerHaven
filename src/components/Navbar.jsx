@@ -9,6 +9,7 @@ function Navbar({
   user,
   handleLogin,
   handleLogout,
+  openDashboard,
 }) {
   const [showMenu, setShowMenu] = useState(false);
   const [showDropdown, setShowDropdown] = useState(false);
@@ -69,6 +70,12 @@ function Navbar({
         >
           Mood
         </a>
+        <a
+          href="#notes"
+          onClick={closeMobileMenu}
+        >
+          Notes
+        </a>
 
         <a
           href="#helplines"
@@ -86,46 +93,81 @@ function Navbar({
 
         {user ? (
           <div className="profile-menu">
-            <span
-              className="user-name"
-              onClick={() =>
-                setShowDropdown(!showDropdown)
-              }
-            >
-              Hi,{" "}
-              {user.displayName.split(" ")[0]} ▼
-            </span>
+           <div
+          className="user-info"
+          onClick={() => setShowDropdown(!showDropdown)}
+          >
+            <img
+           src={
+            user.photoURL ||
+            "https://ui-avatars.com/api/?name=" +
+            user.displayName
+           }
+            alt="Profile"
+           className="profile-pic"
+          />
+
+         <span className="user-name">
+           Hi, {user.displayName.split(" ")[0]} ▼
+         </span>
+           </div>
 
             {showDropdown && (
               <div className="dropdown">
-                <button
-                  onClick={() => {
-                    setShowDropdown(false);
-                    closeMobileMenu();
-                  }}
-                >
-                  My Dashboard
-                </button>
 
-                <button
-                  onClick={() => {
-                    setShowDropdown(false);
-                    closeMobileMenu();
-                  }}
-                >
-                  Profile
-                </button>
+             <button
+              onClick={() => {
+              openDashboard();
+              setShowDropdown(false);
+              closeMobileMenu();
+             }}
+             >
+            📊 Dashboard
+            </button>
 
-                <button
-                  onClick={() => {
-                    handleLogout();
-                    setShowDropdown(false);
-                    closeMobileMenu();
-                  }}
-                >
-                  Logout
-                </button>
-              </div>
+          <button
+          onClick={() => {
+         document
+        .getElementById("notes")
+        ?.scrollIntoView({
+          behavior: "smooth",
+        });
+
+         setShowDropdown(false);
+         closeMobileMenu();
+       }}
+         >
+         📝 Notes
+         </button>
+
+          <button
+          onClick={() => {
+          document
+          .getElementById("tracker")
+          ?.scrollIntoView({
+          behavior: "smooth",
+         });
+
+         setShowDropdown(false);
+         closeMobileMenu();
+        }}
+        >
+       🩸 Tracker
+       </button>
+
+        <hr />
+
+        <button
+        onClick={() => {
+        handleLogout();
+        setShowDropdown(false);
+        closeMobileMenu();
+        }}
+        >
+       🚪 Logout
+      </button>
+
+       </div>
             )}
           </div>
         ) : (

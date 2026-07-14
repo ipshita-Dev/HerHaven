@@ -18,9 +18,9 @@ function Hero() {
   </button>
 </a>
   <a href="#helplines">
-  <button>
-    Learn More
-  </button>
+  <button className="secondary-btn">
+  Learn More
+</button>
 </a>
 </div>
 
