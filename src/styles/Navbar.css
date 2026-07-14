@@ -158,3 +158,66 @@ transition:.3s;
 .dark-theme .logo-text{
 color:#ff9abb;
 }
+
+/* ---------- Mobile Navbar ---------- */
+
+.menu-btn {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: var(--primary);
+  background: none;
+  border: none;
+}
+
+@media (max-width: 768px) {
+
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+  }
+
+  .logo-text {
+    font-size: 24px;
+  }
+
+  .logo-image {
+    height: 40px;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+
+    position: absolute;
+    top: 80px;
+    left: 0;
+
+    width: 100%;
+
+    background: var(--card);
+
+    flex-direction: column;
+
+    gap: 0;
+
+    box-shadow: var(--shadow);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a,
+  .profile-menu,
+  .nav-links button {
+    padding: 16px;
+    width: 100%;
+    text-align: center;
+  }
+}

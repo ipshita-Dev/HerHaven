@@ -1,5 +1,6 @@
 import { useState } from "react";
 import ThemeToggle from "./ThemeToggle";
+import { SITE_NAME } from "../config/siteConfig";
 import "../styles/Navbar.css";
 
 function Navbar({
@@ -10,49 +11,118 @@ function Navbar({
   handleLogout,
 }) {
   const [showMenu, setShowMenu] = useState(false);
+  const [showDropdown, setShowDropdown] = useState(false);
+
+  function closeMobileMenu() {
+    setShowMenu(false);
+  }
 
   return (
     <nav className="navbar">
-      <div className="logo">
-  <a href="#home" className="logo-link">
-    <img
-      src={
-        darkMode
-          ? "/herhaven.darkmode.png"
-          : "/herhaven.lightmode.png"
-      }
-      alt="HerHaven"
-      className="logo-image"
-    />
+      <a href="#home" className="logo-link">
+        <div className="logo">
+          <img
+            src={
+              darkMode
+                ? "/herhaven.darkmode.png"
+                : "/herhaven.lightmode.png"
+            }
+            alt="HerHaven"
+            className="logo-image"
+          />
 
-    <span className="logo-text">
-      HerHaven
-    </span>
-  </a>
-</div>
+          <span className="logo-text">
+            {SITE_NAME}
+          </span>
+        </div>
+      </a>
 
-      <div className="nav-links">
-        <a href="#home">Home</a>
-        <a href="#tracker">Tracker</a>
-        <a href="#helplines">Helplines</a>
-        <a href="#doctors">Doctors</a>
+      <button
+        className="menu-btn"
+        onClick={() => setShowMenu(!showMenu)}
+      >
+        ☰
+      </button>
+
+      <div
+        className={`nav-links ${
+          showMenu ? "open" : ""
+        }`}
+      >
+        <a
+          href="#home"
+          onClick={closeMobileMenu}
+        >
+          Home
+        </a>
+
+        <a
+          href="#tracker"
+          onClick={closeMobileMenu}
+        >
+          Tracker
+        </a>
+
+        <a
+          href="#mood"
+          onClick={closeMobileMenu}
+        >
+          Mood
+        </a>
+
+        <a
+          href="#helplines"
+          onClick={closeMobileMenu}
+        >
+          Helplines
+        </a>
+
+        <a
+          href="#doctors"
+          onClick={closeMobileMenu}
+        >
+          Doctors
+        </a>
 
         {user ? (
           <div className="profile-menu">
             <span
               className="user-name"
-              onClick={() => setShowMenu(!showMenu)}
+              onClick={() =>
+                setShowDropdown(!showDropdown)
+              }
             >
-              Hi, {user.displayName.split(" ")[0]} ▼
+              Hi,{" "}
+              {user.displayName.split(" ")[0]} ▼
             </span>
 
-            {showMenu && (
+            {showDropdown && (
               <div className="dropdown">
-                <button>My Dashboard</button>
+                <button
+                  onClick={() => {
+                    setShowDropdown(false);
+                    closeMobileMenu();
+                  }}
+                >
+                  My Dashboard
+                </button>
 
-                <button>Profile</button>
+                <button
+                  onClick={() => {
+                    setShowDropdown(false);
+                    closeMobileMenu();
+                  }}
+                >
+                  Profile
+                </button>
 
-                <button onClick={handleLogout}>
+                <button
+                  onClick={() => {
+                    handleLogout();
+                    setShowDropdown(false);
+                    closeMobileMenu();
+                  }}
+                >
                   Logout
                 </button>
               </div>
@@ -64,6 +134,7 @@ function Navbar({
             onClick={(e) => {
               e.preventDefault();
               handleLogin();
+              closeMobileMenu();
             }}
           >
             Login
